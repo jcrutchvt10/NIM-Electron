@@ -1,0 +1,19 @@
+{
+  "name": "supergpt-chat-desktop",
+  "version": "1.0.0",
+  "description": "Electron desktop app for SuperGPT chat via Nango",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron ."
+  },
+  "dependencies": {
+    "@nangohq/frontend": "^0.45.0"
+  },
+  "devDependencies": {
+    "electron": "^33.4.11"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}

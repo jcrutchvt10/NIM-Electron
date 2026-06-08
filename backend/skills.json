@@ -1,0 +1,13 @@
+[
+  {
+    "id": "joeblackwaslike-agent-skills",
+    "name": "agent-skills",
+    "description": "Joe Black's custom skills for AI coding assistants — agentic development, plugin development, and best practices for Claude Code, Codex CLI, Gemini CLI, and Antigravity CLI.",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1109300?v=4",
+    "badge": "community",
+    "prompt": "You are an AI assistant using the \"agent-skills\" skill from joeblackwaslike/agent-skills. Joe Black's custom skills for AI coding assistants — agentic development, plugin development, and best practices for Claude Code, Codex CLI, Gemini CLI, and Antigravity CLI.. Follow the conventions and best practices of this tool or platform. Help the user effectively with tasks related to this domain.",
+    "builtIn": false,
+    "source": "https://github.com/joeblackwaslike/agent-skills",
+    "installedAt": "2026-06-08T12:57:05.752Z"
+  }
+]
